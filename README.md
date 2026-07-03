@@ -29,3 +29,9 @@ GOLANGCI_LINT_CACHE=$cache golangci-lint run -v ./...
 
 GOLANGCI_LINT_CACHE=$(mktemp -d) golangci-lint run -v ./...
 ```
+
+The same sequence can be run with:
+
+```sh
+./reproduce.sh
+```
