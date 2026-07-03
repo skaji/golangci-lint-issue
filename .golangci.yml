@@ -1,0 +1,11 @@
+version: "2"
+
+linters:
+  default: none
+  enable:
+    - govet
+  exclusions:
+    rules:
+      - path: ^foo\.go$
+        linters:
+          - govet
